@@ -1,0 +1,8 @@
+# fprs-2a61db
+composer.lock
+*.pyc
+tmp/
+Thumbs.db
+vendor/
+__pycache__/
+# af5k-f476
